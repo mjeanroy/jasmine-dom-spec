@@ -44,3 +44,6 @@ updates:
       # karma-jasmine-html-reporter requires jasmine >= 4
       - dependency-name: karma-jasmine-html-reporter
         update-types: ["version-update:semver-major"]
+      # @rollup/plugin-babel does not support babel 8 yet (peer dependency is @babel/core ^7.0.0)
+      - dependency-name: "@babel/*"
+        update-types: ["version-update:semver-major"]
