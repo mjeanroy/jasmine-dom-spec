@@ -47,3 +47,7 @@ updates:
       # @rollup/plugin-babel does not support babel 8 yet (peer dependency is @babel/core ^7.0.0)
       - dependency-name: "@babel/*"
         update-types: ["version-update:semver-major"]
+      # typescript is only used by @typescript-eslint/parser, which does not support typescript 7 yet
+      # (peer dependency is typescript >=4.8.4 <6.1.0, and typescript 7 no longer exposes the JS compiler API)
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
